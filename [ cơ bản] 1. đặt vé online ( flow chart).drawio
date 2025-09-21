@@ -1,0 +1,117 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Trang-1" id="8R-K7Mh4EpgGbtcSiNdz">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-1" value="bắt đầu" style="ellipse;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" vertex="1" parent="1">
+          <mxGeometry x="110" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-3" target="_V4E2tFJ3nLfloULLJVq-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-3" target="_V4E2tFJ3nLfloULLJVq-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="360" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="340" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-3" value="chọn món ăn từ menu" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="30" y="190" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-5" target="_V4E2tFJ3nLfloULLJVq-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-5" value="Xác nhận món ăn trong giỏ hàng" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" vertex="1" parent="1">
+          <mxGeometry x="30" y="350" width="170" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.613;entryY=0.05;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-1" target="_V4E2tFJ3nLfloULLJVq-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-11" target="_V4E2tFJ3nLfloULLJVq-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="345" y="550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-11" value="tạo mã đơn hàng , kiểm tra và xử lí thanh toán" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" vertex="1" parent="1">
+          <mxGeometry x="270" y="350" width="150" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-19" value="còn hàng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-15" target="_V4E2tFJ3nLfloULLJVq-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-20" value="hết hàng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-15" target="_V4E2tFJ3nLfloULLJVq-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="115" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-15" value="lượng hàng hóa" style="rhombus;whiteSpace=wrap;html=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" vertex="1" parent="1">
+          <mxGeometry x="62.5" y="540" width="105" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-23" value="thanh toán thành công" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-16" target="_V4E2tFJ3nLfloULLJVq-28">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="592.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-24" value="thanh toán thất bại" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-16" target="_V4E2tFJ3nLfloULLJVq-26">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="345" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-16" value="thanh toán&amp;nbsp;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" vertex="1" parent="1">
+          <mxGeometry x="293.75" y="545" width="102.5" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-21" target="_V4E2tFJ3nLfloULLJVq-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="220" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="10" y="735" />
+              <mxPoint x="10" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-21" value="thông báo hết hàng" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="47.5" y="700" width="152.5" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-26">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="167.50285714285712" y="211.42857142857144" as="targetPoint" />
+            <mxPoint x="426.86" y="755" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="409" y="755" />
+              <mxPoint x="843" y="755" />
+              <mxPoint x="843" y="190" />
+              <mxPoint x="193" y="190" />
+              <mxPoint x="193" y="211" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-26" value="thông báo giao dịch không thành công" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="269" y="740" width="145" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-28" target="_V4E2tFJ3nLfloULLJVq-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-28" value="lưu trữ thông tin khách hàng, lịch sử giao dịch" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" vertex="1" parent="1">
+          <mxGeometry x="500" y="440" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-29" value="giao hàng" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" vertex="1" parent="1">
+          <mxGeometry x="680" y="440" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-30" target="_V4E2tFJ3nLfloULLJVq-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-30" value="xác nhận" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#0050ef;fontColor=#ffffff;strokeColor=#001DBC;" vertex="1" parent="1">
+          <mxGeometry x="660" y="590" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-31" value="kết thúc" style="ellipse;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" vertex="1" parent="1">
+          <mxGeometry x="470" y="620" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_V4E2tFJ3nLfloULLJVq-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.574;entryY=-0.01;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="_V4E2tFJ3nLfloULLJVq-29" target="_V4E2tFJ3nLfloULLJVq-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
